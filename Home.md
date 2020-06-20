@@ -1,15 +1,43 @@
 Hi 這裡是隨手製作的一個日和花園wiki
+# 基本資料
+地址 | 高鐵站前東路二段、青商路口
+----|:-----------------------------
+總戶數|200戶
+屋齡|0年
+總樓高|15
+公設比|33.0%
+車位類型|坡道平面
+車位數量|242
+基地面積|716坪
+土地使用分區|商2
+建案規劃|住宅大樓
+構造種類|RC
+建設公司|鉅陞建設
+營造公司|齊陞營造
+建築設計|郭長庚
+坪數資料|1房 18坪 3房 48坪
+資料來源|[樂居](https://www.leju.com.tw/page_blog/view/417)
+
+![image](https://attach.mobile01.com/attach/201810/mobile01-0586bd2bd2fd87c1dd4e5d0f2241e430.jpg)
+
+圖片來源: Mobile01 鉅陞日和花園 https://www.mobile01.com/topicdetail.php?f=456&t=5604187
+
+![image](https://scontent.ftpe7-1.fna.fbcdn.net/v/t1.0-9/45500573_831962543861635_6050756338990972928_o.jpg?_nc_cat=110&_nc_sid=cdbe9c&_nc_oc=AQkSC3c5gM03ubx0aGzoZK-wZpc_UuQgRC04IMANUM2eLAin1cbtCdrgyImBQtHVmaU&_nc_ht=scontent.ftpe7-1.fna&oh=b4567e64eedd14765f61af514d981c8c&oe=5F11DC28)
+![image](https://scontent.ftpe7-2.fna.fbcdn.net/v/t1.0-9/45545853_831962563861633_3933276877254295552_o.jpg?_nc_cat=104&_nc_sid=cdbe9c&_nc_oc=AQkCnSj7F_sgUI-Jqc5BxyvC3k4vVdylX18UHZHH78T6yVgyvbg8fLBFfv_je831xKk&_nc_ht=scontent.ftpe7-2.fna&oh=9ecbf4da7e08c295119db12a833ac10a&oe=5F12DB09)
+
+圖片來源: 江北編 https://www.facebook.com/jiangpei.newsletter
+
 # 購物玩樂
 1. 桃園國際棒球場 [MAP](https://goo.gl/maps/mwnVpESJV1ns8jsN9)
-1. GLORIA OUTLETS 華泰名品城
-1. 大江購物中心
-1. IKEA桃園青埔店
-1. 市立美術館
+1. GLORIA OUTLETS 華泰名品城 [MAP](https://goo.gl/maps/P9FajsmzxNAWonot6)
+1. 大江購物中心 [MAP](https://goo.gl/maps/d4NA8m9T9YRQ29619)
+1. IKEA桃園青埔店 
+1. 市立美術館 
 1. 兒童美術館
-1. 日本橫濱八景島水族館(2020下半年)
-1. 新光影城(2020下半年)
+1. 日本橫濱八景島水族館(2020下半年) [MAP](https://goo.gl/maps/Fqfkis6ta8KDnQzi7)
+1. 新光影城(2020下半年) 
 1. 國泰商旅商場(2020下半年)
-1. 冠德環球購物中心Global Mall(2021)
+1. 冠德環球購物中心Global Mall(2021) 
 
 # 學區
 1. 青埔雙語國小
