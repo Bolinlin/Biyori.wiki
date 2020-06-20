@@ -1,6 +1,6 @@
 Hi 這裡是隨手製作的一個日和花園wiki
 # 購物玩樂
-1. 桃園國際棒球場
+1. 桃園國際棒球場 [MAP](https://goo.gl/maps/mwnVpESJV1ns8jsN9)
 1. GLORIA OUTLETS 華泰名品城
 1. 大江購物中心
 1. IKEA桃園青埔店
